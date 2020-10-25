@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/lokesh45/TeamFormationAssistant/wiki)
+* [Home](https://github.com/AmitMandliya/TeamFormationAssistant/wiki)
 
 **One-click set up with Docker**
 * [Set up instructions](https://github.com/AmitMandliya/TeamFormationAssistant/wiki/Setting-Up-Development-Environment)
