@@ -3,7 +3,7 @@
 * [Home](https://github.com/lokesh45/TeamFormationAssistant/wiki)
 
 **One-click set up with Docker**
-*[Set up instructions](https://github.com/AmitMandliya/TeamFormationAssistant/wiki/Setting-Up-Development-Environment)
+* [Set up instructions](https://github.com/AmitMandliya/TeamFormationAssistant/wiki/Setting-Up-Development-Environment)
 
 **Project Workflow**
 * [Workflow](https://github.com/lokesh45/TeamFormationAssistant/wiki/Project-Workflow)
