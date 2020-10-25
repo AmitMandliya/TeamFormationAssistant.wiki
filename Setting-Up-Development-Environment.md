@@ -1,5 +1,8 @@
 # Setting up the development environment
 
+Setting up with Docker is a one click process and you do not have to worry about any installation documentation given in rest of the wiki pages.<br>
+Those documents can be used if you wish to not do the installation via Docker.
+
 ### Pre-Requisites:
 * [Docker](https://docs.docker.com/get-docker/)
 
