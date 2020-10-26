@@ -9,8 +9,11 @@ There are two teams working on this project, each in their individual capacity. 
 
 ## Set up instructions:
 
-The idea is to have minimal time and efforts spent in setting up the project. Here are the quick steps to install the product.
+The idea is to have minimal time and efforts spent in setting up the project. Here are the quick steps to install the product. <br>
 
+### Installation of our product:
+
+### Installation of product we are comparing to:
 
 
 ## Metrics to be used:
