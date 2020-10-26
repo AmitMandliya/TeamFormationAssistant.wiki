@@ -5,6 +5,8 @@ Setting up with Docker is a one-command process and you do not have to worry abo
 ### Pre-Requisites:
 * [Docker](https://docs.docker.com/get-docker/)
 
+### Video Tutorial
+[![Development Environment Setup](https://github.com/AmitMandliya/TeamFormationAssistant/blob/master/images/Development.png)](https://youtu.be/h9s_frfAIPU)
 ### To build the project:
 ``` docker-compose up --build -d```
 
@@ -17,5 +19,3 @@ Setting up with Docker is a one-command process and you do not have to worry abo
  docker exec -it <container-name> bash 
 ```
 
-Here is how you can do it 
-[Here](https://youtu.be/h9s_frfAIPU)
