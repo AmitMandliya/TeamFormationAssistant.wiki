@@ -27,11 +27,11 @@ c. Is prerequisite knowledge required to install. <br>
 
 2. Does the project give right results (Accuracy): While the lab rats are running the project (i.e. Creating members and giving project details), note is the assignments done is accurate or not. A wrong assignment could be- assigning less experienced person in the team which needed more experienced person. <br>
 
-3. Algorithm test: This is the main part of the analytics. Here we are going to test if the algorithm assigns the team members in a "good" way or not. Here are some of the suggestions to the metrics that can be used to test this:<br>
-a.<br>
-b <br>
-c.<br>
-d.<br>
+3. Software test: This is the main part of the analytics. Here we are going to test if the algorithm assigns the team members in a "good" way or not. Here are some of the suggestions to the metrics that can be used to test this:<br>
+a.  <br>
+b  <br>
+c. <br>
+d. <br>
 
 
 ## How to best utilize the time with the Lab rats:
