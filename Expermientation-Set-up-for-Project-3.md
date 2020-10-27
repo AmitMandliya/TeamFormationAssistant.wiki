@@ -15,7 +15,7 @@ The idea is to have minimal time and efforts spent in setting up the project. Th
 It's a one command installation. The perquisite is Docker. Here are the details for installation: [click](https://github.com/AmitMandliya/TeamFormationAssistant/wiki/Setting-Up-Development-Environment)
 
 ### Installation of product we are comparing to:
-
+Set up instruction can be found [here](https://github.com/TripSage/TeamFormationAssistant/wiki/Set-Up).
 
 ## Metrics to be used:
 
