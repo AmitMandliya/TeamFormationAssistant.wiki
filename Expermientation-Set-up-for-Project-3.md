@@ -27,15 +27,21 @@ c. Is prerequisite knowledge required to install. <br>
 
 2. Does the project give right results (Accuracy): While the lab rats are running the project (i.e. Creating members and giving project details), note is the assignments done is accurate or not. A wrong assignment could be- assigning less experienced person in the team which needed more experienced person. <br>
 
-3. Software test: This is the main part of the analytics. Here we are going to test if the algorithm assigns the team members in a "good" way or not. Here are some of the suggestions to the metrics that can be used to test this:<br>
-a.  <br>
-b  <br>
-c. <br>
-d. <br>
-
+3. Software test: This is the main part of the analytics. Here we are going to test if the algorithm assigns the team members in a "good" way or not. Mock data is already being filled in the database for members and projects. It can be checked if the members assigned to the team are of close experience and other attributes to what is needed or not.<br>
 
 ## How to best utilize the time with the Lab rats:
-
+The one hour of each lab rat can be split in the following manner:<br>
+| Time     | Task                            | Subtask                       | Analyzer 1                                           | Analyzer 2                                                         |
+|----------|---------------------------------|-------------------------------|------------------------------------------------------|--------------------------------------------------------------------|
+| 0 - 10   | Installation of our   product   | Docker                        | Take a note of issues   observed during installation | Take a note of time   taken, help the member in case of any issues |
+| 11 - 30  | Testing of our   product        | Create sample members         | Take the data points from   the tests                | Help the member in case of   any issues.                           |
+|          |                                 | Create project                |                                                      |                                                                    |
+|          |                                 | Check the assignment          |                                                      |                                                                    |
+| 31 - 40  | Installation of other   product | Set up instruction   provided | Take a note of issues   observed during installation | Take a note of time   taken, help the member in case of any issues |
+| 41 - 55  | Testing of other   product      | Create sample members         | Take the data points from   the tests                | Help the lab rat in case of   any issues.                          |
+|          |                                 | Create project                |                                                      |                                                                    |
+|          |                                 | Check the assignment          |                                                      |                                                                    |
+| 55 - 60  | Feedback form                   |                               |                                                      | Assist the lab rat   with the form                                 |
 
 ## What sort of analytics can be performed:
 
