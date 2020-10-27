@@ -44,4 +44,9 @@ The one hour of each lab rat can be split in the following manner:<br>
 | 55 - 60  | Feedback form                   |                               |                                                      | Assist the lab rat   with the form                                 |
 
 ## What sort of analytics can be performed:
+1. Comparison of time taken to install both the products. <br>
+2. Comparison of number of errors observed during installation. <br>
+3. Comparison of the accuracy (if the right team members are assigned or not). <br>
+4. Comparison of both the products with different test criteria like if the team members are assigned properly. <br>
+
 
